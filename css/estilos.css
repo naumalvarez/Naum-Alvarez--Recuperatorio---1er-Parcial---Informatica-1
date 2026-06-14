@@ -1,58 +1,164 @@
-
+/* ==========================================================================
+   CONFIGURACIÓN GENERAL 
+   ========================================================================== */
 * {
-    box-sizing: border-box;
-}
-
-/* Estilos del cuerpo y fondo de la página */
-body {
-    background-image: url('../img/fondo.jpg');
-    /* Se utiliza rem para fuentes y % para fluidez [26, 27] */
-    font-size: 1.2rem;
-    font-family: Arial, sans-serif;
+    box-sizing: border-box; /* Asegura que el padding no altere el ancho total */
     margin: 0;
     padding: 0;
 }
 
-.contenedor-principal {
-    max-width: 1000px;
-    margin: 2rem auto; /* Centrado del bloque */
-    background-color: rgba(255, 255, 255, 0.9); /* Color de fondo para legibilidad [1] */
-    padding: 2.5rem;
+body {
+    background-image: url('../img/fondo.jpg');
+    background-repeat: repeat;
+    background-size: auto; 
+    
+
+    background-attachment: fixed;
+    background-position: center;
+    
+    /* Tipografía base y color general de los textos */
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    line-height: 1.6;
+}
+/* ==========================================================================
+   CONTENEDOR PRINCIPAL 
+   ========================================================================== */
+#contenedor {
+    width: 90%;             /* Ancho adaptable en porcentaje */
+    max-width: 65rem;       /* Ancho máximo en unidades rem */
+    margin: 3rem auto;      /* Centra el contenedor horizontalmente */
+    padding: 2.5rem;        /* Espacio interno en rem */
+    background-color: rgba(255, 255, 255, 0.95); /* Fondo blanco con leve transparencia para legibilidad */
+    border-radius: 0.5rem;
 }
 
-h1, h2 {
-    font-family: 'Montserrat', sans-serif;
-    color: #333;
+/* ==========================================================================
+   TIPOGRAFÍAS Y ENCABEZADOS
+   ========================================================================== */
+h1, h2, h3 {
+    font-family: 'Glegoo', serif; /* Tipografía obligatoria para títulos */
+    color: #111111;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
 }
 
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.8rem; margin-top: 1rem; }
+h3 { font-size: 1.3rem; margin-top: 1.5rem; }
+
+/* ==========================================================================
+   ESTRUCTURA SEMÁNTICA Y COMPONENTES 
+   ========================================================================== */
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 0.1rem solid #dddddd;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #555555;
+    font-style: italic;
+}
+
+/* Menú de navegación */
+nav {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding: 0.8rem 0;
+    border-top: 0.1rem solid #dddddd;
+    border-bottom: 0.1rem solid #dddddd;
+}
 
 nav ul {
-    list-style-type: none; 
-    padding: 0;
-    margin: 1.5rem 0;
-    background-color: #444;
+    list-style-type: none;
 }
 
 nav li {
-    display: inline-block; 
-    margin-right: 1.5rem;
+    display: inline-block;
+    margin: 0 1.5rem;
 }
 
-
-nav a:link { color: white; text-decoration: none; }
-nav a:visited { color: #ccc; }
-nav a:hover { color: #ff6347; text-decoration: underline; }
-nav a:active { color: yellow; }
-
-.foto-galeria {
-    width: 48%; 
-    margin: 1%;
-    border: 2px solid #333; /
+nav a {
+    text-decoration: none;
+    color: #0055aa;
+    font-weight: bold;
+    font-size: 1.05rem;
 }
 
+nav a:hover {
+    text-decoration: underline;
+    color: #003377;
+}
+
+/* Contenido Principal */
+main {
+    margin-bottom: 2.5rem;
+}
+
+p {
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+    text-align: justify;
+}
+
+/* Estilo para la cita  */
+blockquote {
+    font-family: 'Glegoo', serif;
+    font-size: 1.15rem;
+    font-style: italic;
+    color: #444444;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    background-color: #f9f9f9;
+    border-left: 0.4rem solid #0055aa;
+}
+
+/* Elementos multimedia  */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 2rem auto;
+    border-radius: 0.3rem;
+}
+
+iframe {
+    display: block;
+    margin: 2rem auto;
+    max-width: 100%;
+    border: none;
+}
+
+/* Pie de página */
 footer {
     margin-top: 3rem;
-    border-top: 1px solid #999;
-    padding-top: 1rem;
-    font-size: 0.9rem;
+    padding-top: 1.5rem;
+    border-top: 0.1rem solid #dddddd;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666666;
 }
+
+footer address {
+    font-style: normal;
+    margin-bottom: 1rem;
+}
+
+footer address a {
+    color: #0055aa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer address a:hover {
+    text-decoration: underline;
+}
+
+footer p small {
+    display: block;
+    line-height: 1.4;
+}
+
