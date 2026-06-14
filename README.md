@@ -1,2 +1,4 @@
-# Recuperatorio - 1er Parcial - Inform'atica 1
+# Naum Antonio Alvarez Luna
+Primer Parcial - Informática General
+Artes Multimediales - UNA
 
